@@ -1,0 +1,12 @@
+{
+  "name": "@post-mux/extension",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@post-mux/workbench": "0.0.0",
+    "@post-mux/adapter-sdk": "0.0.0",
+    "@post-mux/platforms": "0.0.0"
+  }
+}

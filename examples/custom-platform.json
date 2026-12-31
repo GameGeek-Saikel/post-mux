@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "local.mod-forum",
+  "name": "模组测试论坛（示例）",
+  "locale": "zh-CN",
+  "contentType": "topic",
+  "editorUrl": "https://forum.example.invalid/new-topic",
+  "templates": {
+    "title": "[{{version}}] {{title}}",
+    "body": "{{body}}\n\n{{releaseUrl}}"
+  }
+}

@@ -1,0 +1,76 @@
+.pm-sim[data-editor="qq-group"] {
+  --qq-bg: #f2f2f2;
+  --qq-text: #141414;
+  --qq-divider: #dedede;
+  --qq-focus: #0073ce;
+  --qq-bubble: #cceaff;
+  font-family: "Microsoft YaHei UI", "Segoe UI", "Segoe UI Emoji", sans-serif;
+}
+.pm-sim[data-editor="qq-group"] .sim-control {
+  display: flex;
+  flex-direction: column;
+  background: var(--qq-bg);
+  border-top: 1px solid var(--qq-divider);
+  border-radius: 0 0 8px 8px;
+}
+.pm-sim[data-editor="qq-group"] .sim-insert {
+  order: -1;
+  display: flex;
+  gap: 4px;
+  padding: 6px 10px 0;
+  margin: 0;
+  color: var(--qq-text);
+}
+.pm-sim[data-editor="qq-group"] .sim-insert button[data-action] {
+  border-radius: 5px;
+  color: inherit;
+}
+.pm-sim[data-editor="qq-group"] .sim-insert button[data-action] svg.lucide {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.6;
+}
+.pm-sim[data-editor="qq-group"] .sim-field[data-field="message"] .sim-input {
+  padding: 6px 16px 18px;
+  min-height: 8em;
+  color: var(--qq-text);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  font-family: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.pm-sim[data-editor="qq-group"] .sim-control:focus-within {
+  outline: 2px solid var(--qq-focus);
+  outline-offset: 2px;
+}
+.pm-sim[data-editor="qq-group"] .sim-field .sim-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+.pm-sim[data-editor="qq-group"] .sim-preview {
+  width: fit-content;
+  max-width: 88%;
+  margin-inline-start: auto;
+  padding: 9px 13px;
+  background: var(--qq-bubble);
+  color: var(--qq-text);
+  border-radius: 10px;
+  text-align: start;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.pm-sim[data-editor="qq-group"] .sim-media img {
+  border-radius: 6px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="qq-group"] {
+    --qq-bg: #222225;
+    --qq-text: #f0f1f2;
+    --qq-divider: #414144;
+    --qq-focus: #58b8ff;
+    --qq-bubble: #15589a;
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "post-mux",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "多平台发文工作台与浏览器扩展",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node --experimental-strip-types scripts/serve.mjs",
+    "test:windows-fill": "node --experimental-strip-types --test tests/windows-fill-*.test.mjs && node --experimental-strip-types tests/windows-fill-ui.mjs",
+    "test:windows-native": "node --experimental-strip-types tests/input-observation/windows-integration.mjs",
+    "test:windows-x-readback": "powershell.exe -NoProfile -NonInteractive -File tests/input-observation/x-readback.ps1",
+    "test:windows-discord-readback": "powershell.exe -NoProfile -NonInteractive -File tests/input-observation/discord-readback.ps1",
+    "test:windows-tabs": "powershell.exe -NoProfile -NonInteractive -File tests/input-observation/tabs.ps1",
+    "test:windows-bilibili-readback": "powershell.exe -NoProfile -NonInteractive -File tests/input-observation/bilibili-readback.ps1",
+    "test:windows-heybox-readback": "powershell.exe -NoProfile -NonInteractive -File tests/input-observation/heybox-readback.ps1",
+    "test:e2e": "node tests/browser.mjs && node tests/project-tree.mjs",
+    "test:extension": "node tests/extension.mjs && node tests/extension-setup.mjs",
+    "test:fields": "node tests/fields.mjs",
+    "test:platforms": "node tests/platforms.mjs && node tests/editors.mjs && node tests/boundaries.mjs",
+    "test:assist": "node tests/live-assist.mjs",
+    "test:queue": "node tests/queue-live.mjs && node tests/queue.mjs && node tests/web-jobs.mjs && node tests/queue-controls.mjs && node tests/extension-queue.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && node --experimental-strip-types --test tests/*.test.mjs && npm run build"
+  },
+  "engines": {
+    "node": ">=22.14.0",
+    "npm": ">=10"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "fake-indexeddb": "6.2.9",
+    "playwright-core": "1.66.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.6"
+  }
+}

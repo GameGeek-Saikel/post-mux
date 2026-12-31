@@ -1,0 +1,181 @@
+.pm-sim[data-editor="heybox"] {
+  --hey-bg: #f6f7f8;
+  --hey-text: #32353a;
+  --hey-muted: #686e76;
+  gap: 0;
+  font-family:
+    -apple-system, "Helvetica Neue", "PingFang SC", BlinkMacSystemFont, "Microsoft YaHei", "Noto Sans CJK SC",
+    sans-serif;
+}
+
+.pm-sim[data-editor="heybox"] .sim-media {
+  order: -1;
+  min-height: 110px;
+  margin-bottom: 10px;
+}
+
+.pm-sim[data-editor="heybox"] .sim-media img {
+  width: 94px;
+  height: 94px;
+  border-radius: 8px;
+}
+
+.pm-sim[data-editor="heybox"] .sim-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  background: var(--hey-bg);
+}
+
+.pm-sim[data-editor="heybox"] .sim-control:not([hidden]) {
+  display: contents;
+}
+
+.pm-sim[data-editor="heybox"] .pm-field-title {
+  grid-area: 1 / 2;
+  padding-inline-end: 4px;
+}
+
+.pm-sim[data-editor="heybox"] .pm-compare {
+  order: 3;
+  grid-column: 1 / -1;
+  margin-inline: 10px;
+}
+
+.pm-sim[data-editor="heybox"] .sim-field:not([data-field="tags"]) .pm-field-title label {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.pm-sim[data-editor="heybox"] :is(.sim-input, .sim-preview) {
+  min-width: 0;
+  color: var(--hey-text);
+  padding: 10px;
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  resize: none;
+}
+
+.pm-sim[data-editor="heybox"] .sim-input::placeholder {
+  color: var(--hey-muted);
+  font-size: 14px;
+}
+
+.pm-sim[data-editor="heybox"] .sim-input:focus-visible {
+  outline: 1px solid var(--hey-muted);
+  outline-offset: -1px;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="title"] {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  border-radius: 8px 8px 0 0;
+}
+
+.pm-sim[data-editor="heybox"] .sim-field .sim-control .sim-title-count[data-over] {
+  grid-area: 1 / 3;
+  position: static;
+  visibility: visible;
+  margin: 0;
+  padding-inline-end: 10px;
+  font-size: 11px;
+  line-height: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="title"] :is(.sim-input, .sim-preview) {
+  padding-block: 7px 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 25px;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="body"] {
+  border-radius: 0 0 8px 8px;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="body"] :is(.sim-input, .sim-preview),
+.pm-sim[data-editor="heybox"] > .sim-preview {
+  grid-column: 1 / -1;
+  height: 180px;
+  min-height: 0;
+  max-height: none;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  white-space: pre-wrap;
+  line-height: 25px;
+  font-size: 16px;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="body"] .pm-field-title {
+  grid-area: 2 / 2;
+}
+
+.pm-sim[data-editor="heybox"] .sim-insert {
+  grid-area: 2 / 1;
+  flex-wrap: wrap;
+  min-height: 40px;
+  padding-inline: 10px;
+  gap: 4px;
+}
+
+.pm-sim[data-editor="heybox"] .sim-insert [data-action="undo"] {
+  margin-inline-start: auto;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="tags"] {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 8px;
+  margin-top: 12px;
+  background: transparent;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="tags"] .pm-field-title {
+  grid-area: 1 / 1;
+}
+
+.pm-sim[data-editor="heybox"] [data-field="tags"] :is(.sim-input, .sim-preview) {
+  width: fit-content;
+  min-width: min(86px, 100%);
+  max-width: 100%;
+  min-height: 30px;
+  padding: 5px 8px;
+  background: var(--hey-bg);
+  border-radius: 3px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+@container (max-width: 360px) {
+  .pm-sim[data-editor="heybox"] .sim-insert {
+    padding-inline: 4px;
+    gap: 2px;
+  }
+  .pm-sim[data-editor="heybox"] .sim-insert button {
+    width: 28px;
+    height: 32px;
+  }
+}
+
+@media (hover: hover) {
+  .pm-sim[data-editor="heybox"]
+    .sim-field:not(:hover, :focus-within)
+    .pm-field-title
+    button:not([aria-expanded]) {
+    opacity: 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="heybox"] {
+    --hey-bg: #1a1c1e;
+    --hey-text: #d8d5d0;
+    --hey-muted: #c8c4bd;
+  }
+}

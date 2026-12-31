@@ -1,0 +1,14 @@
+{
+  "name": "@post-mux/platforms",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@post-mux/adapter-sdk": "0.0.0",
+    "@types/mdast": "4.0.4",
+    "remark-gfm": "4.0.1",
+    "remark-parse": "11.0.0",
+    "unified": "11.0.6"
+  }
+}

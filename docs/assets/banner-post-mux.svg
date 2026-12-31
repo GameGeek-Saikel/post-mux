@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 224" role="img" aria-labelledby="title desc">
+  <title id="title">post-mux</title>
+  <desc id="desc">One manuscript, three layouts. A local workspace for preparing posts.</desc>
+  <rect width="1280" height="224" rx="20" fill="#151618"/>
+  <g transform="translate(68 68) scale(2.2)">
+    <rect width="40" height="40" rx="12" fill="#e5e6e9"/>
+    <path fill="#202124" d="M5 13 33 6 26 34 18 23 27 12 15 20Z"/>
+    <path fill="#606165" d="m8 19 7 5-4 8Z"/>
+  </g>
+  <text x="180" y="139" fill="#e5e6e9" font-family="Segoe UI, Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-4">post-mux</text>
+  <g fill="none" stroke="#45464a" stroke-width="1.5">
+    <path d="M652 112h528M719 30v164M916 30v164M1113 30v164" stroke-dasharray="3 7"/>
+  </g>
+  <g fill="#242527" stroke="#606165" stroke-width="1.5">
+    <rect x="648" y="42" width="142" height="140" rx="13"/>
+    <rect x="834" y="59" width="164" height="106" rx="13"/>
+    <path d="M1050 74h126q13 0 13 13v49q0 13-13 13h-86l-23 15v-15h-17q-13 0-13-13V87q0-13 13-13Z"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="6">
+    <path stroke="#e5e6e9" d="M671 67h64M858 83h75M1061 99h69"/>
+    <path stroke="#909196" stroke-width="4" d="M671 90h95m-95 13h95m-95 13h60M671 139h95m-95 13h76M858 106h117m-117 13h117m-117 13h58M1061 121h104"/>
+  </g>
+</svg>

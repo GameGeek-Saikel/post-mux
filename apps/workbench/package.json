@@ -1,0 +1,21 @@
+{
+  "name": "@post-mux/workbench",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@post-mux/adapter-sdk": "0.0.0",
+    "@post-mux/core": "0.0.0",
+    "@post-mux/platforms": "0.0.0",
+    "lucide-react": "0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "turndown": "7.2.5"
+  },
+  "devDependencies": {
+    "@types/turndown": "5.0.6"
+  }
+}

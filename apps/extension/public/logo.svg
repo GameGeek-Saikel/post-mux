@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <style>
+    rect { fill: #292a2d; }
+    path { fill: white; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #e5e6e9; }
+      path { fill: #202124; }
+    }
+  </style>
+  <rect width="40" height="40" rx="12"/>
+  <path d="M5 13 33 6 26 34 18 23 27 12 15 20Z"/>
+  <path d="m8 19 7 5-4 8Z" opacity=".7"/>
+</svg>

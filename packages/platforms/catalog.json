@@ -1,0 +1,11 @@
+[
+  { "schemaVersion": 1, "id": "bilibili", "name": "哔哩哔哩", "locale": "zh-CN", "contentType": "dynamic", "editorUrl": "https://t.bilibili.com/" },
+  { "schemaVersion": 1, "id": "bilibili-article", "name": "哔哩哔哩专栏", "locale": "zh-CN", "contentType": "article", "editorUrl": "https://member.bilibili.com/platform/upload/text/new-edit" },
+  { "schemaVersion": 1, "id": "heybox", "name": "小黑盒", "locale": "zh-CN", "contentType": "article", "editorUrl": "https://www.xiaoheihe.cn/creator/editor/draft/image_text" },
+  { "schemaVersion": 1, "id": "x", "name": "X", "locale": "en", "contentType": "post", "editorUrl": "https://x.com/compose/post" },
+  { "schemaVersion": 1, "id": "reddit", "name": "Reddit", "locale": "en", "contentType": "submission", "editorUrl": "https://www.reddit.com/submit" },
+  { "schemaVersion": 1, "id": "patreon", "name": "Patreon", "locale": "en", "contentType": "post", "editorUrl": "https://www.patreon.com/posts/new" },
+  { "schemaVersion": 1, "id": "afdian", "name": "爱发电", "locale": "zh-CN", "contentType": "post", "editorUrl": "https://afdian.com/edit/article" },
+  { "schemaVersion": 1, "id": "discord", "name": "Discord", "locale": "en", "contentType": "message" },
+  { "schemaVersion": 1, "id": "qq-group", "name": "普通 QQ 群", "locale": "zh-CN", "contentType": "message" }
+]

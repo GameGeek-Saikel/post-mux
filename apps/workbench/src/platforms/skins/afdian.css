@@ -1,0 +1,82 @@
+.pm-sim[data-editor="afdian"] {
+  --afd-accent: #8054ce;
+  container-type: inline-size;
+  font-family:
+    Inter,
+    "MiSans VF",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    Arial,
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    sans-serif;
+}
+.pm-sim[data-editor="afdian"] :is(.sim-input, .sim-preview) {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+}
+.pm-sim[data-editor="afdian"] .sim-input::placeholder {
+  color: color-mix(in srgb, var(--ink) 46%, transparent);
+}
+.pm-sim[data-editor="afdian"] .sim-input:focus-visible {
+  outline: 2px solid var(--afd-accent);
+  outline-offset: 2px;
+}
+.pm-sim[data-editor="afdian"] .sim-field[data-field="title"] :is(.sim-input, .sim-preview) {
+  font-size: clamp(18px, 6.5cqi, 32px);
+  line-height: 1.225;
+  font-weight: 700;
+}
+.pm-sim[data-editor="afdian"] .sim-format {
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--line);
+}
+.pm-sim[data-editor="afdian"] .sim-format button {
+  width: 42px;
+  height: 38px;
+  border-radius: 2px;
+}
+.pm-sim[data-editor="afdian"] .sim-field[data-field="body"] :is(.sim-input, .sim-preview),
+.pm-sim[data-editor="afdian"] > .sim-preview {
+  padding: 16px;
+  min-height: 200px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.pm-sim[data-editor="afdian"] .sim-counter {
+  margin-inline-start: auto;
+  color: var(--sub);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: end;
+}
+.pm-sim[data-editor="afdian"] .sim-preview :is(ul, ol) {
+  padding-inline-start: 2em;
+}
+.pm-sim[data-editor="afdian"] .sim-preview blockquote {
+  border-inline-start: 3px solid var(--afd-accent);
+  padding-inline-start: 1em;
+  color: var(--sub);
+}
+.pm-sim[data-editor="afdian"] .sim-preview a {
+  color: var(--afd-accent);
+}
+.pm-sim[data-editor="afdian"] .sim-field[data-field="tags"] :is(.sim-input, .sim-preview) {
+  font-size: 14px;
+  color: var(--sub);
+}
+.pm-sim[data-editor="afdian"] .sim-media {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="afdian"] {
+    --afd-accent: #c5aaff;
+  }
+}

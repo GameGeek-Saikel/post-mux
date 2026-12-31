@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>post-mux · 本机备忘</title>
+    <link rel="stylesheet" href="material.css" />
+    <link rel="stylesheet" href="popup.css" />
+    <script defer src="hints.js"></script>
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <header>
+      <img src="logo.svg" width="24" height="24" alt="" />
+      <strong>post-mux</strong>
+      <button
+        type="button"
+        class="icon"
+        aria-label="本机与发布说明"
+        data-tip="备忘只保存在本机。post-mux 不读取或填写第三方页面，也不代发。请在目标平台核对账号、受众和附件后手动发布。"
+        data-help
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6zM8.5 12l2.5 2.5 4.5-5" />
+        </svg>
+      </button>
+      <button id="workbench" class="icon" aria-label="打开工作台" data-tip="打开工作台">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M14 3h7v7M11 13 21 3M10 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-5" />
+        </svg>
+      </button>
+    </header>
+    <main>
+      <p id="status" role="status"></p>
+      <details id="manual" open>
+        <summary>本机备忘</summary>
+        <form autocomplete="off">
+          <label for="name">平台名称</label>
+          <input id="name" required maxlength="80" />
+          <div class="address-label">
+            <label for="address">发帖入口（可选）</label>
+            <button
+              type="button"
+              class="icon"
+              aria-label="发帖入口说明"
+              data-tip="填写完整网址，例如 https://forum.example/new。保存时不会访问该页面。请勿填入密钥或私密链接。"
+              data-help
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 11v5M12 8h.01" />
+              </svg>
+            </button>
+          </div>
+          <input id="address" maxlength="1000" type="url" />
+          <button class="primary">保存到本机</button>
+        </form>
+        <p id="result" role="status"></p>
+        <ul id="entries"></ul>
+      </details>
+    </main>
+  </body>
+</html>

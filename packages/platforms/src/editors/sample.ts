@@ -1,0 +1,22 @@
+// 只在本机试贴区和回归测试使用，不覆盖作者的工作区。
+export const sample = [
+  "## 星港日志 · Port notes 🌙",
+  "",
+  "修复了 **存档** 问题。[查看日志](https://example.org/log)",
+  "",
+  "- 灯塔开放",
+  "  - East pier",
+  "- 增加夜景",
+  "",
+  "> 按 `F` 开灯",
+  "",
+  "```text",
+  "  keep indentation",
+  "```",
+  "",
+  "| 区域 | 变化 |",
+  "| --- | --- |",
+  "| 港口 | +1 |",
+  "",
+  "![待配图](https://example.invalid/map.png)",
+].join("\n");

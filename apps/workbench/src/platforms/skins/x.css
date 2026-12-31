@@ -1,0 +1,92 @@
+.pm-sim[data-editor="x"] {
+  --x-divider: #eff3f4;
+  --x-bg: white;
+  --x-fg: #0f1419;
+  --x-hint: #536471;
+  --x-action: #0076b9;
+  --x-progress: #1d9bf0;
+  --x-track: #cfd9de;
+  border-radius: 16px;
+  padding: 12px 16px;
+  background: var(--x-bg);
+  color: var(--x-fg);
+}
+.pm-sim[data-editor="x"] .sim-control:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pm-sim[data-editor="x"] :is(.sim-input, .sim-preview) {
+  color: var(--x-fg);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 12px 0;
+  font: 400 20px/24px TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.pm-sim[data-editor="x"] .sim-field textarea.sim-input {
+  min-height: 121px;
+  max-height: min(745px, 54vh);
+  resize: none;
+  border-bottom: 1px solid var(--x-divider);
+}
+.pm-sim[data-editor="x"] .sim-input::placeholder {
+  color: var(--x-hint);
+  opacity: 1;
+}
+.pm-sim[data-editor="x"] .sim-field textarea.sim-input:focus {
+  outline: 0;
+  border-bottom-color: var(--x-progress);
+}
+.pm-sim[data-editor="x"] .sim-insert {
+  color: var(--x-action);
+  margin: 0;
+  gap: 4px;
+}
+.pm-sim[data-editor="x"] .sim-insert > button {
+  width: 36px;
+  height: 36px;
+}
+.pm-sim[data-editor="x"] .sim-insert > button svg.lucide {
+  width: 23px;
+  height: 23px;
+}
+.pm-sim[data-editor="x"] .sim-insert > button:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--x-progress) 12%, transparent);
+}
+.pm-sim[data-editor="x"] .sim-counter {
+  --progress: clamp(0%, calc(var(--used) * 100% / 280), 100%);
+  --ring: color-mix(in srgb, var(--x-progress), #ffad1f clamp(0%, calc((var(--used) - 259) * 100%), 100%));
+  --tone: color-mix(in srgb, var(--ring), #f4212e clamp(0%, calc((var(--used) - 280) * 100%), 100%));
+  margin: 0 4px 0 auto;
+  min-height: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 0;
+  background: radial-gradient(closest-side, var(--x-bg) 79%, transparent 83%),
+    conic-gradient(var(--tone) var(--progress), var(--x-track) 0);
+}
+.pm-sim[data-editor="x"] .sim-media img {
+  border-radius: 16px;
+}
+.pm-sim[data-editor="x"] :is(.sim-control, .sim-preview) {
+  max-width: 516px;
+  margin-inline: auto;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="x"] {
+    --x-bg: #141414;
+    --x-fg: #e7e9ea;
+    --x-hint: #71767b;
+    --x-divider: #2f3336;
+    --x-track: #536471;
+    --x-action: #9aa1a8;
+  }
+}
+
+.pm-sim[data-editor="x"] .sim-handle {color:var(--x-progress)}

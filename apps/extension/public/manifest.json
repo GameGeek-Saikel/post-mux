@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "post-mux · 本地发布工作台",
+  "description": "本地编辑和预览多平台稿件，手动复制、上传与发布。扩展不读取或填写第三方页面。",
+  "version": "0.5.0",
+  "minimum_chrome_version": "106",
+  "permissions": ["storage", "tabGroups"],
+  "content_scripts": [{
+    "matches": ["http://127.0.0.1/post-mux-group/*"],
+    "js": ["group-tab.js"],
+    "run_at": "document_start"
+  }],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "post-mux",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "background": { "service_worker": "background.js" },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self' data: blob:; media-src 'self' data: blob:; base-uri 'none'; form-action 'none'"
+  }
+}

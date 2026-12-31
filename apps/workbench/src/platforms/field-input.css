@@ -1,0 +1,149 @@
+.sim-format,
+.sim-format > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.sim-format {
+  justify-content: space-between;
+  gap: 4px 8px;
+  margin-bottom: 5px;
+  font: 12px/1.5 var(--md-ref-typeface-plain);
+  color: var(--sub);
+}
+.sim-format button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+.sim-format button:hover,
+.sim-format button:focus-visible {
+  color: var(--on-wash);
+  background: var(--wash);
+}
+.sim-format button svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+@container (max-width: 310px) {
+  .sim-format button {
+    width: 30px;
+  }
+}
+
+.sim-control {
+  min-width: 0;
+  position: relative;
+}
+.sim-control[hidden] {
+  display: none !important;
+}
+.sim-control .sim-rich {
+  cursor: text;
+  min-height: 10em;
+  max-height: 55vh;
+  overflow: auto;
+  white-space: pre-wrap;
+  background: var(--panel);
+  border: 1px solid var(--outline);
+  border-radius: 12px;
+  padding: 12px;
+}
+.sim-rich:empty::before {
+  content: attr(data-placeholder);
+  color: var(--muted);
+  pointer-events: none;
+}
+.sim-format [aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: help;
+}
+.sim-link,
+.sim-insert {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.sim-link {
+  margin-bottom: 8px;
+}
+.sim-link input {
+  flex: 1;
+  min-width: 0;
+}
+.sim-insert {
+  color: var(--sub);
+  margin-top: 4px;
+}
+.sim-insert button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  padding: 0;
+}
+.sim-insert button:hover,
+.sim-insert button:focus-visible {
+  background: var(--hover);
+}
+.sim-insert button svg.lucide {
+  width: 20px;
+  height: 20px;
+}
+.sim-insert .sim-emoji:popover-open {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--panel);
+  padding: 10px;
+  margin: 0;
+  width: min(246px, calc(100vw - 16px));
+  box-shadow: 0 5px 24px #0002;
+}
+.sim-emoji button {
+  height: 36px;
+  font-size: 20px;
+}
+.sim-counter,
+.sim-title-count {
+  display: block;
+  text-align: right;
+  font: 12px/1.5 var(--md-ref-typeface-plain);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.sim-title-count[data-over="true"] {
+  color: var(--error);
+  font-weight: 600;
+}
+.sim-control:not(:focus-within, :hover) .sim-title-count[data-over="false"] {
+  visibility: hidden;
+}
+.sim-title-count {
+  position: absolute;
+  inset-inline-end: 0;
+  bottom: -1.25em;
+  z-index: 1;
+}
+.sim-insert + .sim-counter {
+  width: fit-content;
+  margin-inline-start: auto;
+  margin-top: -26px;
+  min-height: 26px;
+}
+
+.sim-insert button[aria-pressed="true"] {
+  color: var(--on-wash);
+  background: var(--wash);
+}
+.pm-sim[data-editor="x"] [data-action="images"] {
+  order: -1;
+}
+.sim-media figcaption {
+  pointer-events: none;
+}
+.sim-media a {
+  display: block;
+}

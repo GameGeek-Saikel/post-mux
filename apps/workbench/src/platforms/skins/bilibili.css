@@ -1,0 +1,147 @@
+.pm-sim[data-editor="bilibili"] {
+  --bili-muted: #757a81;
+  --bili-topic: #f1f2f3;
+  --bili-blue: #008ac5;
+  gap: 0;
+  padding: 20px 20px 12px;
+  border-radius: 6px;
+  color: #18191c;
+  background: white;
+  font-family: "PingFang SC", HarmonyOS_Regular, "Helvetica Neue", "Microsoft YaHei", sans-serif;
+}
+
+.pm-sim[data-editor="bilibili"] .sim-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.pm-sim[data-editor="bilibili"] .pm-field-title {
+  grid-area: 1 / 2;
+  align-self: start;
+  min-width: 30px;
+}
+
+.pm-sim[data-editor="bilibili"] .pm-field-title label {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.pm-sim[data-editor="bilibili"] .sim-field > .pm-compare {
+  order: 1;
+  grid-column: 1 / -1;
+}
+
+.pm-sim[data-editor="bilibili"] .sim-input {
+  resize: none;
+  caret-color: var(--bili-blue);
+}
+
+.pm-sim[data-editor="bilibili"] .sim-input::placeholder {
+  color: var(--bili-muted);
+}
+
+.pm-sim[data-editor="bilibili"] .sim-input:focus-visible {
+  outline: 1px solid var(--bili-blue);
+  outline-offset: 2px;
+}
+
+.pm-sim[data-editor="bilibili"] [data-field="tags"] {
+  order: -1;
+  margin-bottom: 2px;
+}
+
+.pm-sim[data-editor="bilibili"] [data-field="tags"] :is(.sim-input, .sim-preview) {
+  width: fit-content;
+  min-width: min(96px, 100%);
+  max-width: 100%;
+  min-height: 24px;
+  border-radius: 15px;
+  padding: 2px 10px;
+  font-size: 14px;
+  line-height: 20px;
+  background: var(--bili-topic);
+  color: var(--bili-blue);
+}
+
+.pm-sim[data-editor="bilibili"] [data-field="title"] :is(.sim-input, .sim-preview) {
+  padding: 1px 2px;
+  font-weight: 500;
+}
+
+.pm-sim[data-editor="bilibili"] [data-field="body"] :is(.sim-input, .sim-preview),
+.pm-sim[data-editor="bilibili"] > .sim-preview {
+  min-height: 40px;
+  max-height: 7lh;
+  padding: 0 5px 0 0;
+  white-space: pre-wrap;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.pm-sim[data-editor="bilibili"] [data-field="body"] .pm-field-title {
+  grid-area: 2 / 2;
+  align-self: center;
+  margin-inline: 6px;
+}
+.pm-sim[data-editor="bilibili"] .sim-title-count {
+  inset-inline-end: 3px;
+  bottom: 0.35em;
+}
+.pm-sim[data-editor="bilibili"] [data-field="title"] .sim-input {
+  padding-right: 45px;
+}
+.pm-sim[data-editor="bilibili"] [data-field="body"] {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  row-gap: 12px;
+}
+.pm-sim[data-editor="bilibili"] [data-field="body"] .sim-control:not([hidden]) {
+  display: contents;
+}
+.pm-sim[data-editor="bilibili"] [data-field="body"] :is(.sim-input, .sim-preview) {
+  grid-column: 1 / -1;
+}
+.pm-sim[data-editor="bilibili"] .sim-insert {
+  grid-area: 2 / 1;
+  margin-top: 0;
+  gap: 8px;
+  color: var(--bili-muted);
+}
+
+.pm-sim[data-editor="bilibili"] .sim-insert button:hover {
+  color: var(--bili-blue);
+}
+
+.pm-sim[data-editor="bilibili"] .sim-counter {
+  grid-area: 2 / 3;
+  margin-top: 0;
+  min-height: 0;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pm-sim[data-editor="bilibili"] .sim-media img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+@media (hover: hover) {
+  .pm-sim[data-editor="bilibili"] .sim-field:not([data-field="body"], :hover, :focus-within) .pm-field-title {
+    opacity: 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="bilibili"] {
+    --bili-muted: #90969e;
+    --bili-topic: #101011;
+    --bili-blue: #42c5f5;
+    color: #e7e9eb;
+    background: #17181a;
+  }
+}

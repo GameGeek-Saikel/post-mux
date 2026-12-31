@@ -1,0 +1,163 @@
+.pm-sim[data-editor="discord"] {
+  --dc-text: #2e3035;
+  --dc-hint: #5f606a;
+  --dc-edge: #d8d9df;
+  --dc-field: #f2f3f5;
+  --dc-link: #0068bd;
+  --dc-focus: #4752c4;
+  --dc-quote: #c5c7cf;
+  --dc-code: #f2f3f5;
+}
+.pm-sim[data-editor="discord"] :is(.sim-input, .sim-preview) {
+  font:
+    400 16px/22px "gg sans",
+    "Microsoft YaHei New",
+    "Microsoft YaHei",
+    "Microsoft JhengHei",
+    "Noto Sans",
+    "Helvetica Neue",
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: var(--dc-text);
+  overflow-wrap: anywhere;
+}
+.pm-sim[data-editor="discord"] .sim-control {
+  position: relative;
+}
+.pm-sim[data-editor="discord"] textarea.sim-input {
+  min-height: 58px;
+  max-height: min(336px, 54vh);
+  resize: none;
+  padding: 17px 16px;
+  border: 1px solid var(--dc-edge);
+  border-radius: 8px;
+  background: var(--dc-field);
+  field-sizing: content;
+}
+.pm-sim[data-editor="discord"] .sim-input::placeholder {
+  color: var(--dc-hint);
+  opacity: 1;
+}
+.pm-sim[data-editor="discord"] .sim-input:focus-visible {
+  outline: 2px solid var(--dc-focus);
+  outline-offset: 2px;
+}
+.pm-sim[data-editor="discord"] .sim-control:has(.sim-insert) textarea.sim-input {
+  padding-inline-end: 100px;
+}
+.pm-sim[data-editor="discord"] .sim-control .sim-insert {
+  display: flex;
+  position: absolute;
+  inset-inline-end: 13px;
+  bottom: 11px;
+  margin: 0;
+  padding: 0;
+  gap: 4px;
+}
+.pm-sim[data-editor="discord"] .sim-insert button[data-action] {
+  width: 36px;
+  height: 36px;
+  color: var(--dc-hint);
+}
+.pm-sim[data-editor="discord"] .sim-insert button[data-action="emoji"] {
+  order: 1;
+}
+.pm-sim[data-editor="discord"] .sim-insert button[data-action] svg.lucide {
+  width: 20px;
+  height: 20px;
+}
+.pm-sim[data-editor="discord"] .sim-insert button[data-action]:is(:hover, :focus-visible) {
+  color: var(--dc-text);
+}
+.pm-sim[data-editor="discord"] .sim-format > div {
+  background: var(--dc-field);
+  border: 1px solid var(--dc-edge);
+  border-radius: 8px;
+}
+.pm-sim[data-editor="discord"] .sim-format button {
+  border-radius: 6px;
+}
+@media (hover: hover) {
+  .pm-sim[data-editor="discord"] .sim-field:not(:hover, :focus-within) .sim-format {
+    opacity: 0;
+  }
+}
+@container (max-width: 350px) {
+  .pm-sim[data-editor="discord"] .sim-control:has(.sim-insert) textarea.sim-input {
+    padding: 13px 12px;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 0;
+  }
+  .pm-sim[data-editor="discord"] .sim-control .sim-insert {
+    position: static;
+    padding: 0 8px 5px;
+    justify-content: flex-end;
+    background: var(--dc-field);
+    border: 1px solid var(--dc-edge);
+    border-top: 0;
+    border-radius: 0 0 8px 8px;
+  }
+}
+.pm-sim[data-editor="discord"] .sim-preview {
+  padding: 8px 0;
+  white-space: pre-wrap;
+}
+.pm-sim[data-editor="discord"] .sim-preview :is(p, ul, ol, blockquote) {
+  margin: 0;
+}
+.pm-sim[data-editor="discord"] .sim-preview :is(h1, h2, h3) {
+  font-weight: 700;
+  margin-block: 0.45em 0.2em;
+  line-height: 1.25;
+}
+.pm-sim[data-editor="discord"] .sim-preview h1 {
+  font-size: 1.5em;
+}
+.pm-sim[data-editor="discord"] .sim-preview h2 {
+  font-size: 1.25em;
+}
+.pm-sim[data-editor="discord"] .sim-preview h3 {
+  font-size: 1em;
+}
+.pm-sim[data-editor="discord"] .sim-preview small {
+  font-size: 0.8125em;
+  color: var(--dc-hint);
+}
+.pm-sim[data-editor="discord"] .sim-preview blockquote {
+  border-inline-start: 4px solid var(--dc-quote);
+  padding-inline-start: 12px;
+}
+.pm-sim[data-editor="discord"] .sim-preview :is(pre, code) {
+  background: var(--dc-code);
+  border-radius: 4px;
+  font:
+    0.875rem/1.45 Consolas,
+    monospace;
+  padding: 0.12em 0.3em;
+}
+.pm-sim[data-editor="discord"] .sim-preview pre {
+  margin-block: 4px;
+  padding: 0.6em;
+  overflow-x: auto;
+  border: 1px solid var(--dc-edge);
+  white-space: pre;
+}
+.pm-sim[data-editor="discord"] .sim-preview pre code {
+  padding: 0;
+}
+.pm-sim[data-editor="discord"] .sim-preview a {
+  color: var(--dc-link);
+}
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="discord"] {
+    --dc-text: oklab(95.2693% 0.00079 -0.00254);
+    --dc-hint: oklab(53.6948% 0.00266 -0.01373);
+    --dc-edge: oklab(67.8923% 0.00325 -0.01116 / 12.16%);
+    --dc-field: oklab(25.6757% 0.00063 -0.00759);
+    --dc-focus: #99a4ff;
+    --dc-link: #66c5ff;
+    --dc-quote: #858891;
+    --dc-code: #1e1f22;
+  }
+}

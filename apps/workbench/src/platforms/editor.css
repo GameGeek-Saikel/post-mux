@@ -1,0 +1,321 @@
+@import "./skins/bilibili.css";
+@import "./skins/bilibili-article.css";
+@import "./skins/heybox.css";
+@import "./skins/x.css";
+@import "./skins/reddit.css";
+@import "./skins/patreon.css";
+@import "./skins/afdian.css";
+@import "./skins/discord.css";
+@import "./skins/qq-group.css";
+@import "./skins/custom.css";
+
+.pm-sheet { min-width: 0; }
+.pm-edit-area {
+  min-width: 0;
+  container-type: inline-size;
+}
+.sim-bar,
+.pm-tabs,
+.sim-modes,
+.sim-stats,
+.copy-steps > div,
+.sim-toggle,
+.sim-evidence,
+.trial-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.sim-bar {
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.pm-sheet .pm-tabs {
+  flex-wrap: wrap;
+  gap: 4px;
+  border: none;
+  color: var(--sub);
+}
+.sim-modes {
+  border: 1px solid var(--outline);
+  border-radius: 24px;
+  gap: 0;
+}
+.sim-modes button:first-child {
+  border-radius: 24px 0 0 24px;
+  border-right: 1px solid var(--outline);
+}
+.sim-modes button:last-child {
+  border-radius: 0 24px 24px 0;
+}
+.pm-tabs button,
+.pm-sim .pm-field-title button,
+.sim-evidence :is(a, button),
+.sim-media button,
+.trial-actions [data-help] {
+  border-radius: 24px;
+  min-width: 32px;
+  min-height: 32px;
+  color: var(--sub);
+}
+.pm-tabs button {
+  width: 40px;
+  height: 38px;
+}
+.pm-tabs button:hover,
+.pm-sim .pm-field-title button:hover,
+.sim-evidence :is(a, button):hover,
+.sim-media button:hover,
+.trial-actions [data-help]:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+.pm-tabs button[aria-pressed="true"],
+.pm-field-title button[aria-expanded="true"] {
+  background: var(--wash);
+  color: var(--on-wash);
+}
+.pm-tabs select {
+  width: auto;
+  min-height: 36px;
+  max-width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 4px 8px;
+  border-radius: 8px;
+  color: var(--ink);
+  font-size: 13px;
+  cursor: pointer;
+}
+.pm-tabs select:focus-visible,
+.sim-details textarea:focus-visible {
+  outline: 2px solid var(--primary);
+}
+.copy-steps {
+  max-width: 100%;
+}
+.copy-steps > div {
+  flex-wrap: wrap;
+}
+.copy-steps > div > button {
+  padding: 6px 14px;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.copy-steps button[data-next="true"]:enabled {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-primary);
+}
+.copy-steps button[data-done="true"] {
+  background: var(--wash);
+  color: var(--on-wash);
+}
+.copy-steps button:not([data-next="true"]):hover:enabled {
+  background-color: var(--hover);
+}
+.copy-steps button[data-next="true"]:hover:enabled {
+  box-shadow: var(--md-sys-elevation-1);
+}
+.copy-steps > small:not(:empty) {
+  display: block;
+  margin-top: 6px;
+  color: var(--sub);
+  font-size: 12px;
+}
+.copy-steps dialog textarea,
+.sim-details textarea {
+  padding: 10px;
+  line-height: 1.65;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  resize: vertical;
+}
+.sim-toggle,
+.sim-evidence,
+.trial-actions {
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--sub);
+  line-height: 1.6;
+  margin-block: 8px;
+}
+.trial-actions button {
+  color: var(--primary);
+}
+.pm-sim {
+  margin-inline: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-block: 12px 0;
+}
+.pm-sim .pm-field-title {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--md-ref-typeface-plain);
+  line-height: 1.5;
+  flex-wrap: wrap;
+}
+.pm-sim .pm-field-title label {
+  font-size: 14px;
+  font-weight: 550;
+}
+.pm-sim .pm-field-title button {
+  gap: 4px;
+  font-size: 12px;
+  padding-inline: 6px;
+}
+.pm-sim .pm-field-title button svg.lucide {
+  width: 15px;
+  height: 15px;
+}
+.pm-sim .pm-field-title :is(.pm-bound, .pm-restore) {
+  color: var(--primary);
+}
+.sim-stats {
+  margin-inline-start: auto;
+  gap: 0;
+}
+.sim-field {
+  min-width: 0;
+}
+.sim-field .sim-input,
+.sim-preview {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  line-height: inherit;
+  font-size: inherit;
+  overflow-wrap: anywhere;
+}
+.sim-field textarea.sim-input {
+  field-sizing: content;
+  resize: vertical;
+  min-height: 2.7em;
+  max-height: 54vh;
+}
+.sim-plain,
+.sim-preview pre,
+.sim-details pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.sim-preview :is(h1, h2, h3, h4, h5, h6) {
+  display: block;
+  font-size: 1.2em;
+  margin: 0 0 0.45em;
+}
+.sim-preview :is(p, blockquote, pre, ul, ol) {
+  margin: 0 0 0.8em;
+}
+.sim-preview li > p {
+  margin: 0;
+}
+.sim-preview ol,
+.sim-preview ul {
+  padding-inline-start: 1.5em;
+}
+.sim-preview > :last-child {
+  margin-bottom: 0;
+}
+.sim-preview a {
+  display: inline;
+  white-space: normal;
+  color: var(--primary);
+  text-decoration: underline;
+  cursor: help;
+}
+.sim-preview table {
+  border-collapse: collapse;
+  display: block;
+  overflow: auto;
+}
+.sim-preview td {
+  border: 1px solid var(--line);
+  padding: 4px;
+}
+.sim-media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--sub);
+}
+.sim-media figure {
+  position: relative;
+  margin: 0;
+}
+.sim-media img {
+  display: block;
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.sim-media figcaption {
+  position: absolute;
+  bottom: 2px;
+  left: 2px;
+  border-radius: 3px;
+  background: #17171bb3;
+  color: white;
+  padding: 0 5px;
+}
+.sim-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin-top: 4px;
+}
+.sim-tools .sim-evidence { margin-left: auto; }
+.sim-details[open] { flex: 1 0 100%; min-width: 0; }
+.sim-details {
+  max-width: 100%;
+  padding-block: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.sim-details summary {
+  cursor: pointer;
+  color: var(--sub);
+  font-weight: 550;
+}
+.sim-details[open] summary,
+.sim-details p {
+  margin-bottom: 8px;
+}
+.sim-details pre {
+  background: var(--low);
+  padding: 10px;
+  max-height: 240px;
+  overflow: auto;
+}
+@container (max-width: 450px) {
+  .pm-composer { padding: 12px; }
+  .pm-tabs button {
+    width: 34px;
+  }
+  .copy-steps > div {
+    gap: 4px;
+  }
+  .copy-steps > div > button {
+    padding-inline: 9px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .copy-steps button svg.lucide {
+    width: 15px;
+  }
+}

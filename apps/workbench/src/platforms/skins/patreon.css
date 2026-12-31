@@ -1,0 +1,68 @@
+.pm-sim[data-editor="patreon"] {
+  --patreon-text: #020202;
+  --patreon-placeholder: rgb(0 0 0 / 68%);
+  --patreon-divider: rgb(0 0 0 / 38%);
+  gap: 8px;
+}
+
+.pm-sim[data-editor="patreon"] :is(.sim-input, .sim-preview) {
+  background: transparent;
+  color: var(--patreon-text);
+  border: 0;
+  border-radius: 4px;
+  padding: 2px;
+  font: 337 18px/1.6 "ABC Oracle Plus Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial,
+    sans-serif;
+  letter-spacing: -0.01em;
+}
+.pm-sim[data-editor="patreon"] .sim-input::placeholder {
+  color: var(--patreon-placeholder);
+  opacity: 1;
+}
+.pm-sim[data-editor="patreon"] .sim-field[data-field="title"] :is(.sim-input, .sim-preview) {
+  min-height: calc(1.2em + 4px);
+  padding-inline-start: 0;
+  font-size: clamp(28px, 6cqi, 40px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  resize: none;
+}
+.pm-sim[data-editor="patreon"] .sim-field[data-field="title"] .sim-input::placeholder {
+  color: #757575;
+}
+.pm-sim[data-editor="patreon"][data-audience="restricted"] .sim-field[data-field="summary"] {
+  border-top: 1px dashed var(--patreon-divider);
+  padding-top: 8px;
+}
+.pm-sim[data-editor="patreon"] .sim-field[data-field="summary"] .sim-input {
+  min-height: calc(1.6em + 4px);
+}
+.pm-sim[data-editor="patreon"] .sim-field[data-field="body"] :is(.sim-input, .sim-preview) {
+  min-height: 300px;
+  resize: none;
+}
+.pm-sim[data-editor="patreon"] .sim-preview > :is(p, blockquote, ol, ul, pre):not(:last-child) {
+  margin-bottom: 20px;
+}
+.pm-sim[data-editor="patreon"] .sim-preview blockquote {
+  margin-inline: 0;
+  padding-inline-start: 1em;
+  border-inline-start: 3px solid var(--patreon-divider);
+}
+.pm-sim[data-editor="patreon"] .sim-preview a {
+  color: inherit;
+  text-underline-offset: 0.15em;
+}
+.pm-sim[data-editor="patreon"] .sim-input:focus-visible {
+  outline: 2px solid var(--patreon-divider);
+  outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="patreon"] {
+    --patreon-text: white;
+    --patreon-placeholder: rgb(255 255 255 / 73%);
+    --patreon-divider: rgb(255 255 255 / 46%);
+  }
+}

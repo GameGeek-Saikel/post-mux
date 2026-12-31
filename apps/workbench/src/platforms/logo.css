@@ -1,0 +1,45 @@
+.pm-logo {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  border-radius: 26%;
+  background: var(--container);
+  color: var(--sub);
+  overflow: hidden;
+}
+.pm-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.pm-logo[data-brand="x"] {
+  background: #000;
+}
+.pm-logo[data-brand="x"] img {
+  width: 62%;
+}
+.pm-logo[data-brand="discord"] {
+  background: #5865f2;
+}
+.pm-logo[data-brand="discord"] img {
+  width: 70%;
+}
+.pm-logo[data-brand="qq-group"],
+.pm-logo[data-brand="patreon"] {
+  background: #fff;
+}
+.pm-logo[data-brand="qq-group"] img {
+  width: 78%;
+  max-width: 31px;
+}
+.pm-logo[data-brand="patreon"] img {
+  width: 62%;
+}
+.pm-logo[data-brand="reddit"] {
+  background: transparent;
+  border-radius: 0;
+}

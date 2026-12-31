@@ -1,0 +1,11 @@
+{
+  "name": "@post-mux/adapter-sdk",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@post-mux/core": "0.0.0"
+  }
+}

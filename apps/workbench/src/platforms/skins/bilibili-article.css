@@ -1,0 +1,68 @@
+.pm-sim[data-editor="bilibili-article"] {
+  --column-link: #0082b8;
+  font-family: "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  container-type: inline-size;
+  color: var(--ink);
+  gap: 8px;
+}
+.pm-sim[data-editor="bilibili-article"] > :is(.sim-field, .sim-preview) {
+  width: min(494px, calc(100% - 24px));
+  margin-inline: auto;
+}
+.pm-sim[data-editor="bilibili-article"] :is(.sim-input, .sim-preview) {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  caret-color: var(--column-link);
+}
+.pm-sim[data-editor="bilibili-article"] .sim-input:focus-visible {
+  outline: 1px solid var(--outline);
+  outline-offset: 4px;
+}
+.pm-sim[data-editor="bilibili-article"] [data-field="title"] :is(.sim-input, .sim-preview) {
+  font-size: 24px;
+  line-height: 31px;
+  min-height: 31px;
+  font-weight: 600;
+}
+.pm-sim[data-editor="bilibili-article"] .sim-format {
+  padding-block: 5px;
+  margin-bottom: 16px;
+  border-block: 1px solid var(--line);
+}
+.pm-sim[data-editor="bilibili-article"] .sim-format button {
+  border-radius: 6px;
+}
+.pm-sim[data-editor="bilibili-article"] [data-field="body"] :is(.sim-input, .sim-preview) {
+  min-height: min(18em, 45vh);
+  scrollbar-width: thin;
+}
+.pm-sim[data-editor="bilibili-article"] .sim-counter {
+  margin-top: 10px;
+}
+.pm-sim[data-editor="bilibili-article"] .sim-preview :is(h1, h2, h3) {
+  line-height: 1.5;
+  margin-bottom: 0.65em;
+}
+.pm-sim[data-editor="bilibili-article"] .sim-preview blockquote {
+  border-inline-start: 3px solid var(--line);
+  color: var(--sub);
+  padding-inline-start: 1em;
+}
+.pm-sim[data-editor="bilibili-article"] .sim-preview a {
+  color: var(--column-link);
+  text-underline-offset: 0.2em;
+}
+@media (hover: hover) {
+  .pm-sim[data-editor="bilibili-article"]
+    .sim-field:not(:hover, :focus-within)
+    .pm-field-title button:not([aria-expanded]) {
+    opacity: 0;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .pm-sim[data-editor="bilibili-article"] {
+    --column-link: #52c4ed;
+  }
+}

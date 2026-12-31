@@ -1,0 +1,9 @@
+* text=auto eol=lf
+docs/archive/* -text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# 归档原稿用行尾双空格强制换行。
+docs/archive/Saikel-Publisher-Design.md whitespace=-blank-at-eol
